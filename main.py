@@ -51,43 +51,43 @@ def average_grade():
     print(f"Average grade: {round(avg, 2)}")
 def menu():
         print(f"""
-**************Меню программы**************
-        1. Добавить студента
-        2. Показать всех студентов
-        3. Найти студента
-        4. Изменить оценку
-        5. Удалить студента
-        6. Средний балл
-        0. Выход""")
+**************Menu of the programm**************
+        1. Add Student
+        2. Show all students
+        3. Find the Student
+        4. Change the grade
+        5. Remove the Student
+        6. Calculate an average grade
+        0. Exit""")
         while True:
             try:
-                choice = int(input("vvedite cislo 0-6: "))
+                choice = int(input("Enter the number 0-6: "))
             except ValueError:
-                print("vveli ne cislo!")
+                print("The type is not int!")
                 continue
             if choice == 1:
-                student = input("vvedite imya studenta: ")
+                student = input("Enter the name of a student: ")
                 try:
-                    grade = float(input("vvedite otsenku: "))
+                    grade = float(input("Enter the grade: "))
                 except ValueError:
-                    print("vveli ne cislo!")
+                    print("The type is not float!")
                     continue
                 add_student(student, grade)
             elif choice == 2:
                 show_students()
             elif choice == 3:
-                student = input("vvedite imya studenta: ")
+                student = input("Enter the name of a student: ")
                 find_student(student)
             elif choice == 4:
-                student = input("vvedite imya studenta: ")
+                student = input("Enter the name of a studenta: ")
                 try:
-                    new_grade = float(input("vvedite novuyu otsenku: "))
+                    new_grade = float(input("Enter the new grade: "))
                 except ValueError:
                     print("vveli ne cislo!")
                     continue
                 change_grade(student, new_grade)
             elif choice == 5:
-                student = input("vvedite imya studenta: ")
+                student = input("Enter the name of a student: ")
                 delete_student(student)
             elif choice == 6:
                 average_grade()
