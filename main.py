@@ -38,8 +38,8 @@ def delete_student(student):
     fstudent = student.capitalize()
     if fstudent in students:
         index = students.index(fstudent)
-        del students[index]
-        del grades[index]
+        students.pop(index)
+        grades.pop(index)
         print(f"Student {fstudent} deleted successfully.")
     else:
         print("Student not found")
