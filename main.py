@@ -19,7 +19,7 @@ def show_students():
         print(f"Student: {i}, Grade: {grade}")
 
 def find_student(student):
-    fstudent = student.lower().capitalize()
+    fstudent = student.capitalize()
     if fstudent in students:
         index = students.index(fstudent)
         print(f"Student: {fstudent}, Grade: {grades[index]}")
@@ -27,7 +27,7 @@ def find_student(student):
         print("Student not found")
 
 def change_grade(student, new_grade):
-    fstudent = student.lower().capitalize()
+    fstudent = student.capitalize()
     if fstudent in students:
         index = students.index(fstudent)
         grades[index] = new_grade
@@ -35,7 +35,7 @@ def change_grade(student, new_grade):
     else:
         print("Student not found")
 def delete_student(student):
-    fstudent = student.lower().capitalize()
+    fstudent = student.capitalize()
     if fstudent in students:
         index = students.index(fstudent)
         del students[index]
@@ -83,7 +83,7 @@ def menu():
                 try:
                     new_grade = float(input("Enter the new grade: "))
                 except ValueError:
-                    print("vveli ne cislo!")
+                    print("The type is not float!")
                     continue
                 change_grade(student, new_grade)
             elif choice == 5:
